@@ -65,7 +65,6 @@ Point of sale, inventory, purchasing, CFDI invoicing, loyalty and AI for busines
 
 </div>
 
-<!-- STATS: uncomment after the first successful run of the Metrics workflow
 ## 📊 Activity
 
 <div align="center">
@@ -73,7 +72,6 @@ Point of sale, inventory, purchasing, CFDI invoicing, loyalty and AI for busines
 ![GitHub metrics](./github-metrics.svg)
 
 </div>
--->
 
 ## 💬 Let's build something
 
